@@ -34,6 +34,7 @@ def validator(func):
                     print(f'\nBROWSER has been stopped... \n')
                     sys.exit()
                 else:
+                    print('')
                     url = input('Enter the URL YOU want to visit: ').lower().strip()
     return wrapper
 
